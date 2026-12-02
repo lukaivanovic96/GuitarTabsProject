@@ -1,27 +1,13 @@
-package server;
+package server.handler;
 
-/**
- * Song class represents a song with its title, lyrics, and the ID of the artist who created it.
- */
-public class Song {
-    public Song(String title, String lyrics, int artistId) {
-        this.title = title;
-        this.lyrics = lyrics;
-        this.artistId = artistId;
-    }
+public class SongDto {
 
-    /*
-     * The title of the song.
-     */
     private String title;
-    /**
-     * The lyrics of the song.
-     */
     private String lyrics;
-    /*
-     * The ID of the artist who created the song.
-     */
     private int artistId;
+
+    public SongDto() {
+    }
 
     public String getTitle() {
         return title;
